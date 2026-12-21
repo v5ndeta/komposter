@@ -1,4 +1,0 @@
-Komposter 2.3.22
-- slovenské žánre v ponuke Žáner
-- čistenie jazykových značiek z názvov
-- spoľahlivejšie dopĺňanie žánrov pri výpadku TMDb

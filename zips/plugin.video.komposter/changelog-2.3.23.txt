@@ -1,0 +1,3 @@
+Komposter 2.3.23
+- TMDb odkaz v hlavičke filmu otvára detail filmu
+- kliknutie na hlavičku už nespôsobí chybu prehrávania

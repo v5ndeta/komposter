@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+    <addon id="plugin.video.komposter" name="Komposter" version="2.3.22" provider-name="Ja">
+        <requires>
+            <import addon="xbmc.python" version="3.0.0" />
+            <import addon="script.module.requests" />
+        </requires>
+        <extension point="xbmc.python.pluginsource" library="main.py">
+            <provides>video</provides>
+        </extension>
+        <extension point="xbmc.service" library="service.py" />
+        <extension point="xbmc.addon.metadata">
+            <summary lang="sk_SK">Komposter - vlastný doplnok</summary>
+            <description lang="sk_SK">Katalóg filmov a seriálov z torrent trackera sktorrent.eu so žánrami v názvoch, samostatná kategória animovanej tvorby, rebríčky najsledovanejších filmov a seriálov s náhodným výberom a tipmi na dnešný deň, prehliadanie filmov a seriálov na TMDb so žánrami v názvoch a počtom nájdených zdrojov v hlavičke (detaily, série a epizódy), doplnenie plagátov a popisov z TMDb, história naposledy prehratých titulov a prehrávanie zdrojov z Webshare, Hellspy.to a SkTorrent online.</description>
+            <platform>all</platform>
+            <assets>
+                <icon>icon.png</icon>
+                <fanart>fanart.png</fanart>
+            </assets>
+        </extension>
+    </addon>
+    <addon id="repository.komposter" name="Komposter Repository" version="1.0.0" provider-name="Ja">
+        <requires>
+            <import addon="xbmc.addon" version="12.0.0" />
+        </requires>
+        <extension point="xbmc.addon.repository" name="Komposter">
+            <dir>
+                <info compressed="false">https://v5ndeta.github.io/komposter/addons.xml</info>
+                <checksum>https://v5ndeta.github.io/komposter/addons.xml.md5</checksum>
+                <datadir zip="true">https://v5ndeta.github.io/komposter/zips/</datadir>
+            </dir>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="sk_SK">Komposter – repozitár doplnkov</summary>
+            <description lang="sk_SK">Repozitár doplnku Komposter. Umožňuje pohodlnú inštaláciu a automatické aktualizácie doplnku priamo v Kodi.</description>
+            <platform>all</platform>
+            <assets>
+                <icon>icon.png</icon>
+                <fanart>fanart.png</fanart>
+            </assets>
+        </extension>
+    </addon>
+</addons>

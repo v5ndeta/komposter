@@ -1,0 +1,4 @@
+Komposter 2.4.0
+- testovacia verzia pre overenie aktualizácií
+- TMDb odkaz v hlavičke filmu otvára detail filmu
+- kliknutie na hlavičku už nespôsobí chybu prehrávania
